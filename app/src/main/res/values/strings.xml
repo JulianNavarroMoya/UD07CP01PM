@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">UD07CP01</string>
+    <string name="recargar">Recargar</string>
+    <string name="limpiar">Limpiar</string>
+    <string name="editar">Editar</string>
+    <string name="eliminar">Eliminar</string>
+    <string name="cambiar">Cambiar</string>
+    <string name="cancelar">Cancelar</string>
+    <string name="aceptar">Aceptar</string>
+    <string name="poster">Póster</string>
+    <string name="titulo_editar">Editar película</string>
+    <string name="hint_titulo">Nuevo título</string>
+    <string name="error_titulo_vacio">El título no puede estar vacío</string>
+    <string name="confirmar_eliminar_titulo">Eliminar %1$s</string>
+    <string name="confirmar_eliminar_msg">¿Seguro que quieres eliminar %1$s?</string>
+    <string name="confirmar_limpiar_titulo">Eliminar todas las películas</string>
+    <string name="confirmar_limpiar_msg">¿Seguro que quieres eliminar la lista completa?</string>
+    <string name="lista_eliminada">Se ha eliminado la lista completa</string>
+    <string name="lista_recargada">Lista recargada</string>
+    <string name="anio_fmt">Año: %1$d</string>
+    <string name="duracion_fmt">Duración: %1$d minutos</string>
+    <string name="nacionalidad_fmt">Nacionalidad: %1$s</string>
+</resources>
